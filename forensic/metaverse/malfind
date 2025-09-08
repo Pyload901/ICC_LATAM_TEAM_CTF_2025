@@ -1,0 +1,32 @@
+Volatility 3 Framework 2.11.0
+
+PID	Process	Start VPN	End VPN	Tag	Protection	CommitCharge	PrivateMemory	File output	Notes	Hexdump	Disasm
+
+3904	svchost.exe	0x23872f70000	0x23872fa1fff	VadS	PAGE_EXECUTE_READWRITE	50	1	Disabled	MZ header	
+4d 5a 41 52 55 48 89 e5 48 83 ec 20 48 83 e4 f0 MZARUH..H.. H...
+e8 00 00 00 00 5b 48 81 c3 37 5e 00 00 ff d3 48 .....[H..7^....H
+81 c3 b4 b1 02 00 48 89 3b 49 89 d8 6a 04 5a ff ......H.;I..j.Z.
+d0 00 00 00 00 00 00 00 00 00 00 00 f8 00 00 00 ................	
+0x23872f70000:	pop	r10
+0x23872f70002:	push	r10
+0x23872f70004:	push	rbp
+0x23872f70005:	mov	rbp, rsp
+0x23872f70008:	sub	rsp, 0x20
+0x23872f7000c:	and	rsp, 0xfffffffffffffff0
+0x23872f70010:	call	0x23872f70015
+0x23872f70015:	pop	rbx
+0x23872f70016:	add	rbx, 0x5e37
+0x23872f7001d:	call	rbx
+0x23872f7001f:	add	rbx, 0x2b1b4
+0x23872f70026:	mov	qword ptr [rbx], rdi
+0x23872f70029:	mov	r8, rbx
+0x23872f7002c:	push	4
+0x23872f7002e:	pop	rdx
+0x23872f7002f:	call	rax
+0x23872f70031:	add	byte ptr [rax], al
+0x23872f70033:	add	byte ptr [rax], al
+0x23872f70035:	add	byte ptr [rax], al
+0x23872f70037:	add	byte ptr [rax], al
+0x23872f70039:	add	byte ptr [rax], al
+0x23872f7003b:	add	al, bh
+0x23872f7003d:	add	byte ptr [rax], al

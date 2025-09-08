@@ -1,0 +1,8 @@
+Gadgets information
+============================================================
+0x00000000004012fd : pop rbp ; ret
+0x00000000004017db : pop rdi ; ret
+0x00000000004017dd : pop rsi ; ret
+0x000000000040101a : ret
+
+Unique gadgets found: 4

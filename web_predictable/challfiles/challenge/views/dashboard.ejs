@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="icon" type="image/png" href="/static/images/favicon.png">
+    <style>
+        body { padding-top: 20px; }
+        .container { max-width: 800px; }
+        .flag { margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to your dashboard, <%= user %>!</h1>
+        <% if (flagMessage) { %>
+            <div class="alert alert-success flag" role="alert"><strong>Flag:</strong> <%= flagMessage %></div>
+        <% } %>
+        <a href="/logout" class="btn btn-danger">Logout</a>
+    </div>
+</body>
+</html>

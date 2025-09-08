@@ -1,0 +1,82 @@
+.vscode/
+*.pyc
+__pycache__/
+venv/
+env/
+.venv/
+
+# Python artifacts
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+.cache/
+.pytest_cache/
+
+# Compiled / binary files
+*.elf
+*.o
+*.so
+*.dll
+*.exe
+*.bin
+*.a
+*.lib
+
+# Archives and compressed files (heavy)
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.tar.bz2
+*.tar.xz
+*.7z
+*.rar
+*.gz
+*.xz
+*.bz2
+
+# Disk images and VM files
+*.iso
+*.img
+*.vmdk
+
+# Large media
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.flac
+*.mp3
+*.wav
+
+# Documents (often large)
+*.pdf
+*.psd
+
+# Large data / DB / ML checkpoints
+*.sqlite
+*.db
+*.db3
+*.h5
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+
+# Node / build / package artifacts
+node_modules/
+dist/
+build/
+target/
+*.log
+
+# Docker / environment
+docker-compose.override.yml
+
+# macOS
+.DS_Store
+
+*/**/pid.3904.dmp
+forensic/metaverse/pid.3904.vad.0x23872f70000-0x23872fa1fff.dmp
+forensic/metaverse/memorymap/pid.3904.dmp
